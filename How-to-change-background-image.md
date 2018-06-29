@@ -1,4 +1,4 @@
-This pages describes how to change the background image on the AGRA-KMS server.  The images, stylesheet, and javascript for the site can be found in the app/assets directory within the application.  
+This page describes how to change the background image on the AGRA-KMS server.  The images, stylesheet, and javascript for the site can be found in the app/assets directory within the application.  
 
 * To change the background image, copy the image file into the app/assets/images/agra-kms directory.
 * Edit the stylesheet file named app/assets/stylesheets/agra-kms/_home.scss
